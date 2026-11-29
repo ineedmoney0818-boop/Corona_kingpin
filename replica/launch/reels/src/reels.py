@@ -1,5 +1,8 @@
 # Batch 1 reels. vo = what the AI voice says; captions are built from vo.
 CTA = {"type": "cta", "nocap": True, "vo": "Comment plain, and I'll D M you the link. Start free, no card."}
+# Batch 2+: replies are public ("link's in our bio"), so no DM promise.
+CTA2 = {"type": "cta", "nocap": True, "p": {"line": "Comment <span style=\"color:var(--ac)\">PLAIN</span> for the link"},
+        "vo": "Comment plain for the link. Start free, no card."}
 
 REELS = {
  "01-export-trap": {"hook": "3 hours editing.|Then you tap export…", "hookDur": 3.2, "scenes": [
@@ -46,4 +49,22 @@ REELS = {
    {"type": "title", "p": {"top": 600, "lines": [{"t": "Don't like it?", "size": 100}, {"t": "Trim. Retype.", "size": 100}, {"t": "Move captions.", "acc": True, "size": 100}]},
     "vo": "Don't like the cut? Trim it, retype it, move the captions. On your phone."},
    CTA]},
+ "11-credits-menu": {"hook": "Every AI app has \u201ccredits.\u201d|Here's what ours cost.", "hookDur": 3.0, "scenes": [
+   {"type": "math", "p": {"top": 420, "rows": [["New reel", "4 credits"], ["Carousel", "3 credits"], ["Re-render after edits", "1 credit"], ["Ideas in chat", "1 credit"], ["Saving edits", "free", True]], "at": [3.05, 4.8, 5.9, 8.0, 9.5]},
+    "vo": "Every app has credits. Here's what ours cost. A new reel is four credits. A carousel, three. Re-rendering after an edit, one. Asking for ideas, one. Saving your edits is free.", "min": 9},
+   {"type": "title", "p": {"top": 600, "lines": [{"t": "Unused credits", "size": 100}, {"t": "roll over a month", "acc": True, "size": 100}, {"t": "on paid plans.", "size": 80}]},
+    "vo": "On paid plans, unused credits roll over a month."},
+   {"type": "title", "p": {"top": 560, "gap": .6, "lines": [{"t": "Screenshot it.", "size": 110}, {"t": "Compare it to", "size": 80}, {"t": "what you use now.", "acc": True, "size": 80}]},
+    "vo": "Screenshot it. Compare it to whatever you use now.", "nocap": True},
+   CTA2]},
+ "07-free-plan": {"hook": "What do you actually|get for $0?", "hookDur": 3.2, "scenes": [
+   {"type": "shot", "p": {"src": "pricing", "y0": 700, "y1": 730, "h": 820, "top": 380, "hl": [80, 1100, 920, 220], "hlt": 1.3},
+    "vo": "What does the free plan actually get you? Ten credits a month.", "min": 4},
+   {"type": "math", "p": {"top": 560, "rows": [["Free plan", "10 credits"], ["New reel", "4 credits"], ["That's", "2 reels + re-renders", True]], "at": [.1, .8, 1.7]},
+    "vo": "A new reel is four credits. So that's two reels a month, plus a couple of re-renders."},
+   {"type": "list", "p": {"title": "And:", "top": 560, "gap": 1.0, "items": ["Export works", "Small watermark", "No card needed"]},
+    "vo": "Export works. There's a small watermark. And no card."},
+   {"type": "title", "p": {"top": 620, "lines": [{"t": "Not worth $19?", "size": 110}, {"t": "Stay free.", "acc": True, "size": 130}]},
+    "vo": "If it's not worth nineteen dollars to you, stay free. Seriously."},
+   CTA2]},
 }

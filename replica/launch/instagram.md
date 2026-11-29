@@ -83,7 +83,7 @@ Hashtags (3–5, at the end): `#reelstips #contentcreator #videoediting #smallbu
 
 ## Batch 2: scripts
 
-Same format: 15–30 s, vertical, captions burned in, ending with "Comment PLAIN and I'll DM you the link."
+Same format: 15–30 s, vertical, captions burned in, ending with "Comment PLAIN for the link." (Replies are public; nothing sends DMs.) #7 and #11 are rendered: `reels/07-free-plan.mp4`, `reels/11-credits-menu.mp4`.
 
 ### 7. "The free plan isn't a trap"
 - **Hook (on screen):** "What do you actually get for $0?"
@@ -156,6 +156,8 @@ Windsor's `instagram` connector is linked to @reelplain (account `17841444991627
 | Post #6 Before/after | Sat Nov 28, 7:12 PM | same |
 | PLAIN comment replies | Daily 10:07, 1:07, 4:07, 7:07, 10:07 | Public reply "link's in our bio", flags anything else. The bio link carries `utm_source=instagram` but no campaign, so these sign-ups show as Instagram, not `plain` (links in comments aren't clickable, so a tagged link there wouldn't help) |
 | Sunday report | Sun 6:43 PM | Reel insights, sign-ups, what to make next |
+| Post #11 Credits menu | Tue Dec 1, 7:12 PM | `11-credits-menu.mp4` |
+| Post #7 Free plan | Thu Dec 3, 7:12 PM | `07-free-plan.mp4` |
 
 Videos are hosted in the public Supabase bucket `marketing` (`/storage/v1/object/public/marketing/reels/<file>.mp4`).
 

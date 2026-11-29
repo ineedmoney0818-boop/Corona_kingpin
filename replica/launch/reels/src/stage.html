@@ -129,7 +129,7 @@ S.cta=(t,d,p)=>`<div class="abs" style="left:0;right:0;top:400px;text-align:cent
   <div class="abs card" style="left:140px;top:600px;width:800px;padding:40px 46px;display:flex;gap:28px;align-items:center;${pop(t,.5)}">
    <div style="width:90px;height:90px;border-radius:50%;background:linear-gradient(135deg,#fb8a4f,#c2410c);flex:none"></div>
    <div><div class="mu" style="font-size:32px">you · just now</div><div style="font-size:64px;font-weight:900;margin-top:6px">PLAIN</div></div></div>
-  <div class="abs" style="left:80px;right:80px;top:900px;text-align:center;font-size:54px;font-weight:800;line-height:1.2;${rise(t,1.0)}">Comment <span style="color:var(--ac)">PLAIN</span> and I'll DM you the link</div>
+  <div class="abs" style="left:80px;right:80px;top:900px;text-align:center;font-size:54px;font-weight:800;line-height:1.2;${rise(t,1.0)}">${p.line||'Comment <span style="color:var(--ac)">PLAIN</span> and I\'ll DM you the link'}</div>
   <div class="abs" style="left:80px;right:80px;top:1080px;text-align:center;font-size:40px;${rise(t,1.4)}" class="mu">Start free · no card</div>`;
 // ---------- timeline ----------
 let TL=null;
